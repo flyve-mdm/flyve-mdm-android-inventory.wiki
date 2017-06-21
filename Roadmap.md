@@ -20,6 +20,7 @@ This is the very first document of the roadmap for inventory component mobile wi
 - CAMERAS+ Android / iOS << RESOLUTIONS >>
 - VIDEO+ Android / iOS << RESOLUTION >>
 - BLUETOOH+ Android / _** ? iOS**_
+- JVM+ Android / **not iOS**
 
 ## Not available on iOS
 
