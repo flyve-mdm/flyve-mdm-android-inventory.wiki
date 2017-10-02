@@ -9,7 +9,7 @@ In this wiki you will find information about:
   <tr>
     <td align="center"><a href="https://github.com/flyve-mdm/flyve-mdm-android-inventory/wiki#how-to-install"><b>Installation</b></a></td>
     <td align="center"><a href="https://github.com/flyve-mdm/flyve-mdm-android-inventory/wiki#how-to-use"><b>How to use</b></a></td>
-    <td align="center"><a href="https://github.com/flyve-mdm/flyve-mdm-android-inventory-agent/wiki/inventory-specifications"><b>Inventory Specifications</b></a></td>
+    <td align="center"><a href="https://github.com/flyve-mdm/flyve-mdm-android-inventory/wiki/inventory-specifications"><b>Inventory Specifications</b></a></td>
     <td align="center"><a href="https://github.com/flyve-mdm/flyve-mdm-android-inventory/wiki#how-it-works"><b>How it works</b></a></td> 
   </tr>
   <tr>
