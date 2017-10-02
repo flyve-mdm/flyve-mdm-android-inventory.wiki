@@ -20,7 +20,7 @@ In this wiki you will find information about:
   </tr>
   <tr>
     <td align="center"><a href="https://github.com/flyve-mdm/flyve-mdm-android-inventory/wiki#how-to-build"><b>How to Build</b></a></td>
-    <td align="center"><a href="https://github.com/flyve-mdm/flyve-mdm-android-inventory/wiki/code-documentation"><b>Code Documentation</b></a></td>
+    <td align="center"><b>Code Documentation</b></td>
     <td align="center" colspan="2"><a href="https://github.com/flyve-mdm/flyve-mdm-android-inventory/wiki/roadmap"><b>Roadmap</b></a></td> 
   </tr>
   <tr>
