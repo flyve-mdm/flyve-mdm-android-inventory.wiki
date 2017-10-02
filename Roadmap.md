@@ -1,58 +1,55 @@
-Here we present you those elements available both in Fusion Inventory and Android Inventory that currently work with the Android and iOS devices.
+Here we present you those elements available both in Fusion Inventory and Android Inventory that currently work with the Android.
 
-Our goal is to be able to implement all the specifications and so many more to offer the best funcionality to our users.
+Our goal is to be able to implement all the specifications and so many more to offer the best funcionalities to our users.
 
 
 ## Available on Fusion Inventory specifications
 
-- ACCESSLOG, Android / iOS
-- HARDWARE, Android / iOS
-- OPERATING SYSTEM, Android / iOS
-- BATTERIES+, Android / iOS
-- CPUS+, Android / iOS
-- DRIVES+, Android / iOS
-- ENVS+, Android / _**? iOS**_
-- MEMORIES+, Android / iOS
-- NETWORKS+, Android / iOS
-- SOFTWARES+, Android / _**? iOS**_
-- SIMCARDS+, Android / iOS
-- SENSORS+ Android / iOS
-- BIOS, Android / iOS
+- ACCESSLOG
+- HARDWARE
+- OPERATINGSYSTEM
+- BATTERIES+
+- CPUS+
+- DRIVES+
+- ENVS+
+- MEMORIES+
+- NETWORKS+
+- SOFTWARES+
+- SIMCARDS+
+- SENSORS+
+- BIOS
+- PROCESSES+
+- INPUTS+ 
+- JVM+ 
+- USB+
 
 ## Not available on Fusion Inventory specifications
 
-- CAMERAS+ Android / iOS << RESOLUTIONS >>
-- VIDEO+ Android / iOS << RESOLUTION >>
-- BLUETOOTH+ Android / _**? iOS**_
-- JVM+ Android / **not iOS**
+- CAMERAS+
+- VIDEO+
+- BLUETOOH+
+- JVM+
 
-## Not available on iOS
+## Not available on Android from Fusion Inventory specifications
 
-- PROCESSES+, Android / **not iOS**
-- INPUTS+, Android / **not iOS**
-- JVM+ Android / **not iOS**
-- USB+ Android / **not iOS**
-
-## Not available on Android and iOS from Fusion Inventory specifications
-
-- ANTIVIRUS+, **not Android** / **not iOS**
-- SLOTS+, **not Android** / **not iOS**
-- CONTROLLERS+, **not Android** / **not iOS**
-- MONITORS+, **not Android** / **not iOS**
-- LICENSEINFOS+, **not Android** / **not iOS**
-- LOCAL_GROUPS+, **not Android** / **not iOS**
-- LOCAL_USERS+, **not Android** / **not iOS**
-- LOGICAL_VOLUMES+, **not Android** / **not iOS**
-- PHYSICAL_VOLUMES+, **not Android** / **not iOS**
-- PORTS+, **not Android** / **not iOS**
-- PRINTERS+, **not Android** / **not iOS**
-- USERS+, **not Android** / **not iOS**
-- STORAGES+, **not Android** / **not iOS**
-- SOUNDS+, **not Android** / **not iOS**
-- VIRTUALMACHINES+, **not Android** / **not iOS**
-- VOLUME_GROUPS+, **not Android** / **not iOS**
-- REMOTE_MGMT+, **not Android** / **not iOS**
+- ANTIVIRUS+
+- SLOTS+
+- CONTROLLERS+
+- MONITORS+
+- LICENSEINFOS+
+- LOCAL_GROUPS+
+- LOCAL_USERS+
+- LOGICAL_VOLUMES+
+- PHYSICAL_VOLUMES+
+- PORTS+
+- PRINTERS+
+- USERS+
+- STORAGES+
+- SOUNDS+
+- VIRTUALMACHINES+
+- VOLUME_GROUPS+
+- REMOTE_MGMT+
 
 <br>
 
-_**The information here provided could change at any given time, in order to update the Roadmap as we increase our inventory elements.**_
+_**The information here provided could change at any given time, in order to update the Roadmap as we increase our inventory elements**_
