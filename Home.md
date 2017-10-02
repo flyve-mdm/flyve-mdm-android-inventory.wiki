@@ -1,24 +1,41 @@
-
 ![](https://user-images.githubusercontent.com/663460/26935464-54267e9c-4c6c-11e7-86df-8cfa6658133e.png)
 
-# **Welcome to the Wiki of Flyve MDM Inventory Library for Android**
+# **Welcome to the Wiki of Flyve MDM Inventory Library for Android!**
 
 In this wiki you will find information about:
 
-|[Installation](#how-to-install)|[How to use](#how-to-use)  | [Inventory Specifications](https://github.com/flyve-mdm/flyve-mdm-android-inventory-agent/wiki/inventory-specifications)|[How it works](#how-it-works)|[Code Documentation](https://github.com/flyve-mdm/flyve-mdm-android-inventory-agent/wiki/code-documentation)|
-|:----------:|:------------:|:-----------------------:|:---------------------:|:-----------------------:|
-|Download the latest version from...|Code examples|Our own library|What you need to know|Detailed documentation of the project|
+
+<table>
+  <tr>
+    <td align="center"><a href="https://github.com/flyve-mdm/flyve-mdm-android-inventory/wiki#how-to-install"><b>Installation</b></a></td>
+    <td align="center"><a href="https://github.com/flyve-mdm/flyve-mdm-android-inventory/wiki#how-to-use"><b>How to use</b></a></td>
+    <td align="center"><a href="https://github.com/flyve-mdm/flyve-mdm-android-inventory-agent/wiki/inventory-specifications"><b>Inventory Specifications</b></a></td>
+    <td align="center"><a href="https://github.com/flyve-mdm/flyve-mdm-android-inventory/wiki#how-it-works"><b>How it works</b></a></td> 
+  </tr>
+  <tr>
+    <td align="center">Download the latest version from...</td>
+    <td align="center">Code examples</td>
+    <td align="center">Our own library</td>
+    <td align="center">What you need to know</td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/flyve-mdm/flyve-mdm-android-inventory/wiki#how-to-build"><b>How to Build</b></a></td>
+    <td align="center"><a href="https://github.com/flyve-mdm/flyve-mdm-android-inventory/wiki/code-documentation"><b>Code Documentation</b></a></td>
+    <td align="center" colspan="2"><a href="https://github.com/flyve-mdm/flyve-mdm-android-inventory/wiki/roadmap"><b>Roadmap</b></a></td> 
+  </tr>
+  <tr>
+    <td align="center">Learn how</td>
+    <td align="center">Detailed documentation of the project</td>
+    <td align="center" colspan="2">We go further</td>
+  </tr>
+</table>
 
 
 ## Summary
 
-This library helps you to create a complete inventory of your Android device: both hardware and software informations are collected. You get the data about processor, memory, drives, sensors, etc., and also the list and description of installed application on any devices in a beautifull XML as protocol compatible with FusionInventory for GLPI.
-
-You can find more information by clicking [here](http://fusioninventory.org/documentation/dev/spec/protocol/inventory.html).
+This library helps you to create a complete inventory of your Android device: both hardware and software informations are collected. You get the data about networks, memory, drives, sensors, etc., and also the list and description of installed applications on any devices in a beautifull XML as protocol compatible with Fusion Inventory for GLPI.
 
 ## How to install
-
-Download the latest JAR or grab via...
 
 - **Maven**
 
@@ -31,7 +48,9 @@ Download the latest JAR or grab via...
 </dependency>
 ```
 
-- Insert on **build.gradle** at app level:
+- **Gradle** 
+
+Insert on build.gradle at app level:
 
 ```
 compile 'org.flyve:inventory:1.0.0'
@@ -43,26 +62,29 @@ compile 'org.flyve:inventory:1.0.0'
 <dependency org='org.flyve' name='inventory' rev='1.0.0'>
   <artifact name='inventory' ext='pom' ></artifact>
 </dependency>
-
 ```
 
-Also you can visit [**Bintray repository**](https://bintray.com/flyve-mdm/inventory/flyve-mdm-android-inventory).
+You can also find us on [**Bintray repository**](https://bintray.com/flyve-mdm/inventory/flyve-mdm-android-inventory).
 
 ## How to use
 
 It's easy to implement in your code just as you can see in this example:
 
 ```
-InventoryTask inventoryTask = new InventoryTask(MainActivity.this, "Agent_v1.0", new InventoryTask.OnTaskCompleted() {
+InventoryTask inventoryTask = new InventoryTask(this.context, "FlyveMDM-Agent_v1.0");
+
+inventoryTask.getXML(new InventoryTask.OnTaskCompleted() {
   @Override
-  public void onTaskCompleted(String data) {
-    Log.d("XML", data);
+  public void onTaskSuccess(String data) {
+      Log.d("mdm", data);
+  }
+
+  @Override
+  public void onTaskError(Throwable error) {
+    Log.e("mdm", error.getMessage());
   }
 });
-
-inventoryTask.execute();
 ```
-
 
 ## How it works
 
@@ -70,7 +92,7 @@ This Library was created from the Fusion Inventory Agent following the [Inventor
 
 You need Android 1.6 or API 10 at least for work.
 
-The Flyve MDM Inventory Library for Android is a Free Software project under the [GPLv3 license](https://www.gnu.org/licenses/gpl-3.0.html)
+The Flyve MDM Inventory Library for Android is a Free Software project under the [GPLv3 license](https://www.gnu.org/licenses/gpl-3.0.html).
 
 
 ## How to build
@@ -85,4 +107,4 @@ For build you need open terminal and put this 2 line of code:
 gradle bintrayUpload --info
 ```
 
-With the last line you can send your code to bintray.com
+With the last line you can send your code to [Bintray](https://bintray.com/).
