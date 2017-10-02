@@ -1,6 +1,6 @@
 ![](https://user-images.githubusercontent.com/663460/26935464-54267e9c-4c6c-11e7-86df-8cfa6658133e.png)
 
-# **Welcome to the Wiki of Flyve MDM Inventory Library for Android!**
+**Welcome to the Wiki of Flyve MDM Inventory Library for Android!**
 
 In this wiki you will find information about:
 
