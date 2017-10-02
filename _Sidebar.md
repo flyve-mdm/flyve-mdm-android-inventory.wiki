@@ -5,4 +5,4 @@
 * [How to build](home#how-to-build)
 * [Roadmap](roadmap)
 * [Inventory Specifications](inventory-specifications)
-* Code documentation
+* [Code documentation](code-documentation)
